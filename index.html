@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="app.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      .container {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        background-color: rgb(166, 157, 157) smoke;
+        border: 1px solid black;
+      }
+
+      .ri-checkbox-circle-fill {
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+     <h1 class="text-center text-5xl font-bold text-green-700">
+          Focus on <span class="text-orange-800">Today</span>
+        </h1>
+    <div class="container w-[50%] mt-8 px-10 py-5 flex flex-col gap-5 justify-center space-y-5">
+        
+      <div class="main-container space-y-5">
+       
+
+        <div>
+          <div class="first-part flex gap-5 text-4xl font-bold">
+            <h2>Today</h2>
+            <h2>☀️</h2>
+          </div>
+          <p class="text-xl  text-gray-400">Raise the bar by completing your  goals!</p>
+          <div class="progress-bar w-[90%] border-1 border-gray-400 rounded-full overflow-hidden h-[20px]">
+            <div class="value w-[0px] h-full bg-green-700"></div>
+          </div>
+          <p class="text-red-400 error-message hidden">Please select 3 goals!</p>
+
+          <div class="goal-container flex w-full flex-col gap-2 justify-center">
+            <div class="goal-1 flex gap-2 items-center">
+              <i class="ri-checkbox-blank-circle-line text-2xl text-gray-400"></i>
+              <input
+                class="goal-input w-full text-gray-400 px-2 py-2 text-xl border-none"
+                type="text"
+                placeholder="Add new goal... "
+              />
+            </div>
+            <div class="goal-2 flex gap-2 items-center">
+              <i class="ri-checkbox-blank-circle-line text-2xl text-gray-400"></i>
+              <input
+                class="goal-input w-full text-gray-400 px-2 py-2 text-xl border-none"
+                type="text"
+                placeholder="Add new goal... "
+              />
+            </div>
+            <div class="goal-3 flex gap-2 items-center">
+              <i class="ri-checkbox-blank-circle-line text-2xl text-gray-400"></i>
+              <input
+                class="goal-input w-full text-gray-400 px-2 py-2 text-xl border-none"
+                type="text"
+                placeholder="Add new goal... "
+              />
+            </div>
+          </div>
+
+          <h3 class="text-2xl font-bold text-center py-4">Move one step ahead today!</h3>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
